@@ -1,0 +1,39 @@
+commit a8be8906c77cef265e1fd9e9e4576afd7b7b5d91
+Author: Andrew <ajg42@njit.edu>
+Date:   Fri Sep 19 11:34:06 2025 -0400
+
+    Revert "Another text file"
+    
+    This reverts commit 3003a177c97695e03f64fcf4cc52598730efc020.
+
+commit 3003a177c97695e03f64fcf4cc52598730efc020
+Author: Andrew <ajg42@njit.edu>
+Date:   Fri Sep 19 11:30:59 2025 -0400
+
+    Another text file
+    
+    Added some text in a file to the directory
+
+commit 943573128ec47efe1b58d9cd3841ae8a3cf8eca7
+Author: Andrew <ajg42@njit.edu>
+Date:   Fri Sep 19 11:27:22 2025 -0400
+
+    Little message
+    
+    Added a little message to the end of the hostname file
+
+commit 740722cec0420f66617e5da626f4e97c4ec0a5eb
+Author: Andrew <ajg42@njit.edu>
+Date:   Fri Sep 19 11:04:11 2025 -0400
+
+    Mess with os-release
+    
+    Appended a message to the end of os-release
+
+commit bd904e81888375487a43e5fa35660b3db66c22b3
+Author: Andrew <ajg42@njit.edu>
+Date:   Fri Sep 19 10:43:19 2025 -0400
+
+    Initial Commit
+    
+    Repo starting point
